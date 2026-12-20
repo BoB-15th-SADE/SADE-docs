@@ -62,7 +62,7 @@ plugins:
             OpenAPI 명세: OpenAPI specifications
             로그: Logs
             연결 방식 고르기: Choose a method
-            CSV 업로드: CSV upload
+            로그 파일 업로드: Log file upload
             syslog 수신: syslog receiver
             Kafka 구독: Kafka subscription
             로그 필드: Log fields
@@ -122,7 +122,7 @@ nav:
       - OpenAPI 명세: connect/specs.md
       - 로그:
           - 연결 방식 고르기: connect/logs.md
-          - CSV 업로드: connect/logs-csv.md
+          - 로그 파일 업로드: connect/logs-csv.md
           - syslog 수신: connect/logs-syslog.md
           - Kafka 구독: connect/logs-kafka.md
           - 로그 필드: connect/schema.md
